@@ -47,6 +47,7 @@ Processing Unit (GPU).
 * [WebGL Off the Main Thread](https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/) - How to use Web Workers in WebGL.
 * [Optimizing Scenes for Better WebGL Performance](https://www.soft8soft.com/docs/manual/en/introduction/Optimizing-WebGL-performance.html) - optimization techniques that proved to work well for creating WebGL-based interactives.
 * [First steps in WebGL](https://dev.to/aralroca/first-steps-in-webgl-385c) - Learn what WebGL is and how it works by drawing a triangle.
+* [Stopping Mobile Thermal Throttling In Three.js With DPR Clamping And GLB Packing](https://www.gurdharam.com/blog/threejs-mobile-dpr-optimization) - DPR clamping, IntersectionObserver pausing, and mobile GLB frame budgets.
 
 ### Blog Series
 
